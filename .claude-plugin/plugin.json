@@ -1,0 +1,4 @@
+{
+  "name": "skills-sovra-beaglebone",
+  "description": "Set up your BeagleBone Black or other BeagleBoard, build projects for it in Sovra's Code workspace, deploy them with one click and check how the board is doing. Anything that changes the board asks you first."
+}
